@@ -1,0 +1,12 @@
+[Unit]
+Description=Automata fenyerő fenyerzekelo alapjan
+After=plasma-workspace.target
+PartOf=plasma-workspace.target
+
+[Service]
+ExecStart=%h/.local/bin/als-brightness.py
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=plasma-workspace.target
