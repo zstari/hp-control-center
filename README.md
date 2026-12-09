@@ -21,3 +21,11 @@ PyQt6 vezérlőközpont HP EliteBook laptopokhoz (tesztelve: HP EliteBook 850 G8
     cd hp-control-center
     chmod +x install.sh
     ./install.sh
+
+## Felelősségkizárás (Disclaimer)
+
+A szoftver rendszerszintű konfigurációkat módosít (PAM hitelesítés, systemd szolgáltatások, hardveres jogosultságok). A programot **mindenki kizárólag a saját felelősségére** használja. A fejlesztő nem vállal felelősséget semmilyen esetleges adatvesztésért, rendszerhibáért vagy hardveres problémáért.
+
+## Disclaimer
+
+This software modifies system-level configurations (PAM authentication, systemd services, hardware permissions). **Use it strictly at your own risk.** The developer assumes no responsibility or liability for any potential data loss, system issues, or hardware damage.
